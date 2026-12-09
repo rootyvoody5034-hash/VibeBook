@@ -25,7 +25,7 @@ export default function App() {
   return (
     <ThemeProvider>
       <AuthProvider>
-        <BrowserRouter>
+        <HashRouter>
           <Header />
           <Routes>
             <Route path="/login" element={<LoginPage />} />
